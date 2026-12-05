@@ -150,7 +150,7 @@ vendor_metrics = compute_vendor_metrics(filtered_df)
 weekly_agg     = compute_weekly_aggregates(filtered_df)
 
 # Format for display
-total_pdd_fmt  = format_pdd(total_pdd)
+total_pdd_fmt  = f"{total_pdd / 1_000_000:,.2f}MM"
 wdea_fmt       = format_dea(wdea)   if wdea  is not None else "—"
 wudea_fmt      = format_dea(wudea)  if wudea is not None else "—"
 
